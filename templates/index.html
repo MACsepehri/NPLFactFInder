@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPL Fact Finder</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="hero">
+            <h1><span class="accent">NPL</span> Fact <span class="accent">Finder</span></h1>
+            <p class="subtitle">مدل زبانی ساده که بر اساس متنت، فکت‌های مرتبط رو بهت پیشنهاد میده!</p>
+        </header>
+
+        <main>
+            <div class="input-panel">
+                <label for="entry-text">هر چیزی بنویس، از علاقت یا هرچی... 🧠</label>
+                <div class="input-row">
+                    <input id="entry-text" type="text" placeholder="مثلاً: سیاه‌چاله‌ها، موسیقی جاز، یا..." autocomplete="off">
+                    <button type="button" id="submit-button">
+                        <span class="btn-label">پیشبینی</span>
+                        <span class="btn-spinner" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="results" id="results" hidden>
+                <h2>نتایج 📚</h2>
+                <div id="result-list" class="result-list"></div>
+            </div>
+
+            <div class="error" id="error-box" hidden></div>
+        </main>
+
+        <footer class="footer">
+            <p>داده‌ها از <a href="https://huggingface.co/datasets/Royal-lobster/10001-Science-Facts" target="_blank" rel="noopener">10001 Science Facts</a> — NPL Fact Finder</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
